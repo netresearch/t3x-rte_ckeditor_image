@@ -1,0 +1,1 @@
+- `Build/Scripts/verify-harness.sh` is re-synced with the agent-harness skill's current `verify-harness.sh`. Level 3 now also reports a missing `.harness/checkpoints.yml` (a warning) and counts an enabled `captainhook/hook-installer` plugin as git-hook auto-setup.
