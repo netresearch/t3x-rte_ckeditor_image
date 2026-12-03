@@ -426,8 +426,10 @@ git -c gpg.ssh.allowedSignersFile=allowed_signers tag -v <release-tag>
 
 ```bash
 gh attestation verify <downloaded-file> \
-  --repo netresearch/t3x-rte_ckeditor_image
+  --repo lufox-digital/t3x-rte_ckeditor_image
 ```
+
+Releases published before the organisation rename (2026-12-04) carry the old signer identity `https://github.com/netresearch/…`, so this command rejects them. Do not widen the pattern to the old name: `netresearch` is now another organisation. Verify such a release with `gh attestation verify <file> --owner netresearch --format json` and check that `.[].verificationResult.signature.certificate.sourceRepositoryOwnerIdentifier` is `151247`, the immutable ID of our organisation (path derived from the sigstore-go source, not yet tried on a real release).
 
 See [SLSA](https://slsa.dev) for the framework overview and [the attestations index](https://github.com/netresearch/t3x-rte_ckeditor_image/attestations) for this project's published provenance.
 

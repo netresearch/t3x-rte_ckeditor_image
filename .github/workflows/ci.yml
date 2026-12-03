@@ -26,7 +26,7 @@ concurrency:
 # Per-extension test matrix (intentional-drift). Security/quality jobs are in checks.yml.
 jobs:
   ci:
-    uses: netresearch/typo3-ci-workflows/.github/workflows/ci.yml@main
+    uses: lufox-digital/typo3-ci-workflows/.github/workflows/ci.yml@main
     permissions:
       contents: read
     with:
@@ -52,7 +52,7 @@ jobs:
   # detaches the requirement (the old context never reports and the PR
   # stays BLOCKED waiting on it).
   e2e:
-    uses: netresearch/typo3-ci-workflows/.github/workflows/e2e.yml@main
+    uses: lufox-digital/typo3-ci-workflows/.github/workflows/e2e.yml@main
     permissions:
       contents: read
     with:

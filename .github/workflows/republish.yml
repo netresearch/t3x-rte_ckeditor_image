@@ -25,7 +25,7 @@ permissions: {}
 
 jobs:
   republish:
-    uses: netresearch/typo3-ci-workflows/.github/workflows/republish.yml@main
+    uses: lufox-digital/typo3-ci-workflows/.github/workflows/republish.yml@main
     permissions:
       contents: read
     with:
