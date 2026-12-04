@@ -1,6 +1,6 @@
 .. include:: /Includes.rst.txt
 
-.. Copyright (c) 2025-2026 Netresearch DTT GmbH
+.. Copyright (c) 2025-2026 Lufox Digital GmbH
    SPDX-License-Identifier: AGPL-3.0-or-later
 
 .. _troubleshooting-frontend-issues:
@@ -437,7 +437,7 @@ Issue: Unexpected `rel="noreferrer"` on External Linked Images
 * Internal links (`/page` or `t3://page?uid=42`) do **not** receive the
   attribute
 
-**Cause:** This is intentional behaviour added in `#799 <https://github.com/netresearch/t3x-rte_ckeditor_image/issues/799>`__.
+**Cause:** This is intentional behaviour added in `#799 <https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/799>`__.
 The Fluid `Link.html` partial used for figure-wrapped linked images
 mirrors TYPO3 typolink security semantics — it appends `rel="noreferrer"`
 when the target opens a new browsing context **and** the URL is external
@@ -614,7 +614,7 @@ Getting Help
 
 If issues persist after troubleshooting:
 
-1. **Check GitHub Issues:** https://github.com/netresearch/t3x-rte_ckeditor_image/issues
+1. **Check GitHub Issues:** https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues
 2. **Review Changelog:** Look for breaking changes in CHANGELOG.md
 3. **TYPO3 Slack:** Join `#typo3-cms <https://typo3.slack.com/archives/typo3-cms>`__
 4. **Stack Overflow:** Tag questions with ``typo3`` and ``ckeditor``

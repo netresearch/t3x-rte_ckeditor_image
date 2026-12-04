@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -27,7 +27,7 @@ use TYPO3\TestingFramework\Core\Functional\FunctionalTestCase;
  * declaration with the computed `max-width`, so every resized image rendered at
  * full width.
  *
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license AGPL-3.0-or-later
  *
  * @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/863

@@ -1,5 +1,5 @@
 <!--
-Copyright (c) 2025-2026 Netresearch DTT GmbH
+Copyright (c) 2025-2026 Lufox Digital GmbH
 SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 
@@ -8,7 +8,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 ## Project Overview
 
 **Project:** rte_ckeditor_image - TYPO3 CKEditor 5 Image Extension
-**Organization:** Netresearch DTT GmbH
+**Organization:** Lufox Digital GmbH
 **License:** AGPL-3.0-or-later
 
 This extension provides advanced image handling for CKEditor 5 in TYPO3, including:

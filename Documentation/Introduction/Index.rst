@@ -1,6 +1,6 @@
 .. include:: /Includes.rst.txt
 
-.. Copyright (c) 2025-2026 Netresearch DTT GmbH
+.. Copyright (c) 2025-2026 Lufox Digital GmbH
    SPDX-License-Identifier: AGPL-3.0-or-later
 
 .. _introduction:
@@ -189,8 +189,8 @@ Version Information
 
 :Supported TYPO3: 13.4.21+ LTS, 14.3+ LTS
 :License: AGPL-3.0-or-later
-:Repository: `github.com/netresearch/t3x-rte_ckeditor_image <https://github.com/netresearch/t3x-rte_ckeditor_image>`__
-:Maintainer: `Netresearch DTT GmbH <https://www.netresearch.de/>`__
+:Repository: `github.com/lufox-digital/t3x-rte_ckeditor_image <https://github.com/lufox-digital/t3x-rte_ckeditor_image>`__
+:Maintainer: `Lufox Digital GmbH <https://www.lufox.de/>`__
 
 
 .. _requirements:

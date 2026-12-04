@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -36,7 +36,7 @@ use DOMText;
  *
  * Pure function without I/O or state, like SecurityRelComputer.
  *
- * @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/969
+ * @see https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/969
  *
  * @internal
  */

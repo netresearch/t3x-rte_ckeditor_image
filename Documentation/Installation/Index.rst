@@ -1,6 +1,6 @@
 .. include:: /Includes.rst.txt
 
-.. Copyright (c) 2025-2026 Netresearch DTT GmbH
+.. Copyright (c) 2025-2026 Lufox Digital GmbH
    SPDX-License-Identifier: AGPL-3.0-or-later
 
 .. _installation:
@@ -11,7 +11,7 @@ Installation
 
 Installation steps live alongside the RTE setup workflow in
 :ref:`integration-configuration-rte-setup`. See also the README on
-`GitHub <https://github.com/netresearch/t3x-rte_ckeditor_image#installation>`__
+`GitHub <https://github.com/lufox-digital/t3x-rte_ckeditor_image#installation>`__
 for the quick-start composer command.
 
 .. seealso::

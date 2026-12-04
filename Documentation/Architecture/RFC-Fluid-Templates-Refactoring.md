@@ -1,5 +1,5 @@
 <!--
-Copyright (c) 2025-2026 Netresearch DTT GmbH
+Copyright (c) 2025-2026 Lufox Digital GmbH
 SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 
@@ -462,7 +462,7 @@ This refactoring represents a **high-value, high-complexity modernization** with
 
 ## References
 
-- Issue #399: https://github.com/netresearch/t3x-rte_ckeditor_image/issues/399
+- Issue #399: https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/399
 - TYPO3 ViewFactoryInterface Docs: https://docs.typo3.org/c/typo3/cms-core/main/en-us/Changelog/13.3/Feature-104773-GenericViewFactory.html
 - Consensus Analysis: Multi-model validation (gemini-2.5-pro, gemini-2.5-flash)
 - Expert Review: Thinkdeep analysis via gemini-3-pro-preview

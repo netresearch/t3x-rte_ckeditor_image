@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -19,7 +19,7 @@ use TYPO3\TestingFramework\Core\Unit\UnitTestCase;
  * These tests validate critical JavaScript configurations by parsing
  * the source files. This ensures important fixes aren't accidentally reverted.
  *
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license AGPL-3.0-or-later
  *
  * @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/546

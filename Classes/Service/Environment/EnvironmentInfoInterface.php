@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -17,7 +17,7 @@ use TYPO3\CMS\Core\Authentication\BackendUserAuthentication;
  * Wraps TYPO3 static calls (GeneralUtility::getIndpEnv, Environment::getPublicPath)
  * behind an injectable interface to enable unit testing.
  *
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license AGPL-3.0-or-later
  */
 interface EnvironmentInfoInterface

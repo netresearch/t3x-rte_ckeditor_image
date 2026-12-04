@@ -1,5 +1,5 @@
 <!--
-    Copyright (c) 2025-2026 Netresearch DTT GmbH
+    Copyright (c) 2025-2026 Lufox Digital GmbH
     SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 <svg id="netresearch-logo" data-name="Netresearch Logo" xmlns="http://www.w3.org/2000/svg"
@@ -10,7 +10,7 @@
             .nr-letter{fill:#595a62;}
         </style>
     </defs>
-    <title>Netresearch DTT GmbH</title>
+    <title>Lufox Digital GmbH</title>
     <g>
         <path class="nr-frame"
               d="M209.6,0V31.62h32.77a26.38,26.38,0,0,1,26.44,26.43V242a26.38,26.38,0,0,1-26.44,26.44H209.6V300h47.93a42.77,42.77,0,0,0,42.86-42.86V42.89A42.76,42.76,0,0,0,257.53,0ZM43.25,0A42.76,42.76,0,0,0,.39,42.89V257.18A42.76,42.76,0,0,0,43.25,300H91.18V268.46H58.4A26.38,26.38,0,0,1,32,242v-184A26.37,26.37,0,0,1,58.4,31.62H91.18V0Z"

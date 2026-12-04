@@ -1,5 +1,5 @@
 <!--
-Copyright (c) 2025-2026 Netresearch DTT GmbH
+Copyright (c) 2025-2026 Lufox Digital GmbH
 SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 
@@ -236,7 +236,7 @@ If you have questions about migration:
 
 1. Check this guide first
 2. Read the RFC: `Documentation/Architecture/RFC-Fluid-Templates-Refactoring.md`
-3. Open a GitHub issue: https://github.com/netresearch/t3x-rte_ckeditor_image/issues
+3. Open a GitHub issue: https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues
 4. Search existing issues for similar questions
 
 ## Additional Resources
@@ -244,4 +244,4 @@ If you have questions about migration:
 - **RFC Document:** `Documentation/Architecture/RFC-Fluid-Templates-Refactoring.md`
 - **Security Checklist:** `Documentation/Architecture/Security-Validation-Checklist.md`
 - **TYPO3 ViewFactoryInterface:** https://docs.typo3.org/c/typo3/cms-core/main/en-us/Changelog/13.3/Feature-104773-GenericViewFactory.html
-- **Issue #399:** https://github.com/netresearch/t3x-rte_ckeditor_image/issues/399
+- **Issue #399:** https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/399

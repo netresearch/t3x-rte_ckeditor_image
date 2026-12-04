@@ -1,6 +1,6 @@
 .. include:: /Includes.rst.txt
 
-.. Copyright (c) 2025-2026 Netresearch DTT GmbH
+.. Copyright (c) 2025-2026 Lufox Digital GmbH
    SPDX-License-Identifier: AGPL-3.0-or-later
 
 .. _integration-security:
@@ -175,8 +175,8 @@ External link security (`rel="noreferrer"`)
 
 Automatic `rel="noreferrer"` on figure-wrapped linked images, mirroring
 TYPO3 typolink semantics. Closes
-`#799 <https://github.com/netresearch/t3x-rte_ckeditor_image/issues/799>`__
-(see `CHANGELOG.md <https://github.com/netresearch/t3x-rte_ckeditor_image/blob/main/CHANGELOG.md>`__
+`#799 <https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/799>`__
+(see `CHANGELOG.md <https://github.com/lufox-digital/t3x-rte_ckeditor_image/blob/main/CHANGELOG.md>`__
 for the version this shipped in).
 
 Linked images that are wrapped in `<figure>` (e.g. when a caption is set)
@@ -335,7 +335,7 @@ Report security vulnerabilities to:
 
 -  **TYPO3 Security Team**: security@typo3.org
 -  **Extension maintainer**: Via `GitHub private vulnerability reporting
-   <https://github.com/netresearch/t3x-rte_ckeditor_image/security/advisories/new>`__.
+   <https://github.com/lufox-digital/t3x-rte_ckeditor_image/security/advisories/new>`__.
    Do not report vulnerabilities in public GitHub issues.
 
 Related documentation

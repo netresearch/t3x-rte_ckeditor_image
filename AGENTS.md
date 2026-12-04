@@ -1,4 +1,4 @@
-<!-- Copyright (c) 2025-2026 Netresearch DTT GmbH | SPDX-License-Identifier: AGPL-3.0-or-later -->
+<!-- Copyright (c) 2025-2026 Lufox Digital GmbH | SPDX-License-Identifier: AGPL-3.0-or-later -->
 <!-- FOR AI AGENTS - Human readability is a side effect, not a goal -->
 <!-- Managed by agent: keep sections and order; edit content, not structure -->
 <!-- Last updated: 2026-11-08 | Last verified: 2026-11-08 -->
@@ -13,7 +13,7 @@ Handles image insertion, processing, rendering with captions, links, popups, qua
 
 - **Package**: `netresearch/rte-ckeditor-image` (Composer) / `rte_ckeditor_image` (TER)
 - **Namespace**: `Netresearch\RteCKEditorImage\`
-- **Repository**: [github.com/netresearch/t3x-rte_ckeditor_image](https://github.com/netresearch/t3x-rte_ckeditor_image)
+- **Repository**: [github.com/lufox-digital/t3x-rte_ckeditor_image](https://github.com/lufox-digital/t3x-rte_ckeditor_image)
 - **Tech Stack**: PHP ^8.2, TYPO3 ^13.4.21 || ^14.3, CKEditor 5
 - **License**: AGPL-3.0-or-later
 - **Current Version**: see `version` in `ext_emconf.php` (authoritative source)
@@ -112,7 +112,7 @@ E2E_TYPO3_VERSION=13 E2E_VARIANT=fsc ./Build/Scripts/runTests.sh -s e2e -p 8.5  
 
 ## CI/CD
 
-Workflows in `.github/workflows/` are thin wrappers over centralized reusable workflows: `netresearch/typo3-ci-workflows` (ci, e2e, release, republish, security) and `netresearch/.github` (CodeQL, betterleaks, zizmor, community automation). The per-repo test matrix lives in `.github/workflows/ci.yml`; CGL and coverage cell selection are decided by the central workflow. Keep E2E job names in sync with the branch ruleset's required status checks (see the comment in `ci.yml` -- renaming silently detaches the requirement).
+Workflows in `.github/workflows/` are thin wrappers over centralized reusable workflows: `lufox-digital/typo3-ci-workflows` (ci, e2e, release, republish, security) and `lufox-digital/.github` (CodeQL, betterleaks, zizmor, community automation). The per-repo test matrix lives in `.github/workflows/ci.yml`; CGL and coverage cell selection are decided by the central workflow. Keep E2E job names in sync with the branch ruleset's required status checks (see the comment in `ci.yml` -- renaming silently detaches the requirement).
 
 **CI matrix**: PHP 8.2/8.3/8.4/8.5/8.6 x TYPO3 ^13.4.21/^14.3 (10 build combinations); E2E: TYPO3 v13/v14 x setup variants `fsc`/`core-only`/`bootstrap` = 6 blocking contexts.
 

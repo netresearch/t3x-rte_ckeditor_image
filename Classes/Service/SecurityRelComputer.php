@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -21,7 +21,7 @@ namespace Netresearch\RteCKEditorImage\Service;
  * Both methods are pure functions — no I/O, no DI — to keep them
  * trivially unit-testable.
  *
- * @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/799
+ * @see https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/799
  *
  * @internal
  */

@@ -1,27 +1,27 @@
 {
     "name": "netresearch/rte-ckeditor-image",
     "type": "typo3-cms-extension",
-    "description": "Image support in CKEditor for the TYPO3 ecosystem - by Netresearch",
-    "homepage": "https://github.com/netresearch/t3x-rte_ckeditor_image",
+    "description": "Image support in CKEditor for the TYPO3 ecosystem - by Lufox",
+    "homepage": "https://github.com/lufox-digital/t3x-rte_ckeditor_image",
     "license": "AGPL-3.0-or-later",
     "authors": [
         {
             "name": "Sebastian Koschel",
-            "email": "sebastian.koschel@netresearch.de",
+            "email": "sebastian.koschel@lufox.de",
             "role": "Developer",
-            "homepage": "https://www.netresearch.de/"
+            "homepage": "https://www.lufox.de/"
         },
         {
             "name": "Sebastian Mendel",
-            "email": "sebastian.mendel@netresearch.de",
+            "email": "sebastian.mendel@lufox.de",
             "role": "Developer",
-            "homepage": "https://www.netresearch.de/"
+            "homepage": "https://www.lufox.de/"
         },
         {
             "name": "Rico Sonntag",
-            "email": "rico.sonntag@netresearch.de",
+            "email": "rico.sonntag@lufox.de",
             "role": "Developer",
-            "homepage": "https://www.netresearch.de/"
+            "homepage": "https://www.lufox.de/"
         }
     ],
     "require": {

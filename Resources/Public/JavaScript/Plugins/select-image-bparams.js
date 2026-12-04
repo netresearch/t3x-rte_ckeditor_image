@@ -31,7 +31,7 @@
  * with `bparams.join('|')` and not URL-encode (PSR-7 would decode `%7C`
  * back to `|` before `explode('|', ...)`, defeating any encoding).
  *
- * @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/821
+ * @see https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/821
  *
  * @param {string|undefined|null} allowedExtensions - Comma-separated list,
  *   e.g. `"jpg,jpeg,png,webp"`. The contract is a string; `null` and

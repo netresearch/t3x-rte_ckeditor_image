@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -24,7 +24,7 @@ use TYPO3\CMS\Core\Configuration\ExtensionConfiguration;
  * - includedTablesOnly: Inclusion list mode - only process specified tables
  * - excludedTables: Exclusion list mode - exclude specified tables from processing
  *
- * @author Sebastian Mendel <sebastian.mendel@netresearch.de>
+ * @author Sebastian Mendel <sebastian.mendel@lufox.de>
  */
 final readonly class RteSoftrefEnforcer
 {

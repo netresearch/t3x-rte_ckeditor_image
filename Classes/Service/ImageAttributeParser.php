@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -19,10 +19,10 @@ use DOMXPath;
  * RESPONSIBILITY: Extract raw attributes from HTML strings only.
  * NO business logic, NO validation, NO sanitization - just parsing.
  *
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license AGPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de/
  */
 class ImageAttributeParser
 {
@@ -84,7 +84,7 @@ class ImageAttributeParser
      *
      * @return array{link: array<string,string>, images: array<int,array{attributes: array<string,string>, originalHtml: string}>}
      *
-     * @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/546
+     * @see https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/546
      */
     public function parseLinkWithImages(string $html): array
     {
@@ -177,7 +177,7 @@ class ImageAttributeParser
      *
      * @return array{attributes: array<string,string>, caption: string, captionHtml: string, link: array<string,string>, figureClass: string, figureWidth: string}
      *
-     * @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/555
+     * @see https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/555
      */
     public function parseFigureWithCaption(string $html): array
     {
@@ -274,7 +274,7 @@ class ImageAttributeParser
      *
      * @return string Normalised width (e.g. `26.43%`), or empty string if absent or unparsable
      *
-     * @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/863
+     * @see https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/863
      */
     private function parseCssWidthDeclaration(string $style): string
     {
@@ -371,7 +371,7 @@ class ImageAttributeParser
         // "not(ancestor::figure)" ensures we only check root-level figures, not nested ones.
         // This prevents table figures (<figure class="table"><table>...<figure class="image"><img>...)
         // from matching via their deeply nested image figures.
-        // @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/692
+        // @see https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/692
         $figuresWithImages = $xpath->query('//figure[not(ancestor::figure)][./img or ./a/img]');
 
         return $figuresWithImages !== false && $figuresWithImages->length > 0;

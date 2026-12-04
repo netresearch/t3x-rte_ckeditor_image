@@ -1,6 +1,6 @@
 .. include:: /Includes.rst.txt
 
-.. Copyright (c) 2025-2026 Netresearch DTT GmbH
+.. Copyright (c) 2025-2026 Lufox Digital GmbH
    SPDX-License-Identifier: AGPL-3.0-or-later
 
 .. _start:
@@ -22,7 +22,7 @@ CKEditor Image Support
    en
 
 :Author:
-   Netresearch DTT GmbH
+   Lufox Digital GmbH
 
 :License:
    This document is published under the
@@ -32,7 +32,7 @@ CKEditor Image Support
 :Rendered:
    |today|
 
-Image support in CKEditor for the TYPO3 ecosystem - by Netresearch.
+Image support in CKEditor for the TYPO3 ecosystem - by Lufox.
 
 ----
 

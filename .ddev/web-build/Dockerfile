@@ -1,4 +1,4 @@
-# Copyright (c) 2025-2026 Netresearch DTT GmbH
+# Copyright (c) 2025-2026 Lufox Digital GmbH
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 ARG BASE_IMAGE
@@ -8,7 +8,7 @@ ENV EXTENSION_KEY "rte_ckeditor_image"
 ENV DDEV_SITENAME "rte-ckeditor-image"
 ENV EXTENSION_TITLE "RTE CKEditor Image"
 ENV EXTENSION_DESCRIPTION "Image support in CKEditor for the TYPO3 ecosystem"
-ENV GITHUB_URL "https://github.com/netresearch/t3x-rte_ckeditor_image"
+ENV GITHUB_URL "https://github.com/lufox-digital/t3x-rte_ckeditor_image"
 
 # Copy landing page template (uses PHP to dynamically get git info)
 RUN rm -f /var/www/html/index.html

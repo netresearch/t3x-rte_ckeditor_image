@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -15,10 +15,10 @@ namespace Netresearch\RteCKEditorImage\Domain\Model;
  * SECURITY: All security validation MUST occur before DTO construction.
  * This DTO represents validated, sanitized data ready for presentation.
  *
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license AGPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de/
  */
 final readonly class ImageRenderingDto
 {

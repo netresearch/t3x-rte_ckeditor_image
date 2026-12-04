@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -37,7 +37,7 @@ use TYPO3\TestingFramework\Core\Functional\FunctionalTestCase;
  * - Figures WITHOUT caption → output as just <img> (Standalone template)
  * - This is semantically correct: <figure> should only be used with <figcaption>
  *
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license AGPL-3.0-or-later
  *
  * @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/580
