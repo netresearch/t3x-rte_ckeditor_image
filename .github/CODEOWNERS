@@ -6,14 +6,14 @@
 # See: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
 
 # Default owners for everything in the repo
-* @netresearch/typo3
+* @lufox-digital/typo3
 
 # GitHub Actions and CI/CD configuration
-.github/ @netresearch/typo3
+.github/ @lufox-digital/typo3
 
 # Security-sensitive files
-SECURITY.md @netresearch/sec @netresearch/typo3
+SECURITY.md @lufox-digital/sec @lufox-digital/typo3
 
 # Documentation
-Documentation/ @netresearch/typo3
-*.md @netresearch/typo3
+Documentation/ @lufox-digital/typo3
+*.md @lufox-digital/typo3

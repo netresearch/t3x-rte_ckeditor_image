@@ -37,8 +37,8 @@ The following teams have access to sensitive project resources:
 
 | Team | Access Level | Scope |
 |------|-------------|-------|
-| [@netresearch/typo3](https://github.com/orgs/netresearch/teams/typo3) | Write | Source code, CI/CD workflows, issue management |
-| [@netresearch/sec](https://github.com/orgs/netresearch/teams/sec) | Security | Security advisories, vulnerability reports, SECURITY.md |
+| [@lufox-digital/typo3](https://github.com/orgs/lufox-digital/teams/typo3) | Write | Source code, CI/CD workflows, issue management |
+| [@lufox-digital/sec](https://github.com/orgs/lufox-digital/teams/sec) | Security | Security advisories, vulnerability reports, SECURITY.md |
 | Repository Admins | Admin | Branch protection, secrets, team membership, releases |
 
 **Secrets** (managed via GitHub Encrypted Secrets, admin-only):

@@ -14,7 +14,7 @@ permissions: {}
 
 jobs:
   translations:
-    uses: netresearch/typo3-ci-workflows/.github/workflows/crowdin-translations.yml@main
+    uses: lufox-digital/typo3-ci-workflows/.github/workflows/crowdin-translations.yml@main
     permissions:
       contents: read
     # Only these two secrets are passed, not `secrets: inherit`.
