@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -27,7 +27,7 @@ use TYPO3\CMS\Core\Resource\FileInterface;
  * `src` (display URL, NOT tracked). This listener keeps `src` in sync with the
  * file's current public URL.
  *
- * @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/612
+ * @see https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/612
  */
 class UpdateImageReferences
 {

@@ -1630,7 +1630,7 @@ function edit(selectedImage, editor, imageAttributes) {
                 // Default class for NEW block images when dialog returns empty class
                 // (e.g. new insertion with "none" click behavior).
                 // For existing images, preserve the current class even if empty.
-                // See: https://github.com/netresearch/t3x-rte_ckeditor_image/issues/655
+                // See: https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/655
                 const imageClass = attributes.class || defaultImageClass(isNewImage, isInlineImage);
 
                 const newImageAttributes = {
@@ -3180,7 +3180,7 @@ export default class Typo3Image extends Plugin {
 
                     // Consume the parent <a> element to prevent CKEditor's link plugin
                     // from also processing it, which would create double <a> tags
-                    // See: https://github.com/netresearch/t3x-rte_ckeditor_image/issues/655
+                    // See: https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/655
                     if (effectiveLinkElement) {
                         consumable.consume(effectiveLinkElement, { name: true });
                     }

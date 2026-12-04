@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -23,10 +23,10 @@ use TYPO3\CMS\Core\View\ViewFactoryInterface;
  *
  * SECURITY: All validation MUST occur in ImageResolverService before reaching this layer.
  *
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license AGPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de/
  */
 class ImageRenderingService
 {
@@ -54,7 +54,7 @@ class ImageRenderingService
     /**
      * Default partial root path (TYPO3 standard location per issue #547).
      *
-     * @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/547
+     * @see https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/547
      */
     private const PARTIAL_ROOT_PATH = 'EXT:rte_ckeditor_image/Resources/Private/Partials/';
 
@@ -152,7 +152,7 @@ class ImageRenderingService
         // Figure wrapper is only needed when there's a caption.
         // Alignment classes (image-left, image-center, image-right) without caption
         // should render as standalone <img> with the alignment class on the element.
-        // See: https://github.com/netresearch/t3x-rte_ckeditor_image/issues/595
+        // See: https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/595
         $needsFigureWrapper = $hasCaption;
 
         return match (true) {

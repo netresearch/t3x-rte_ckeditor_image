@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -28,7 +28,7 @@ use TYPO3\TestingFramework\Core\Functional\FunctionalTestCase;
  * TypoScript plus this extension's setup.typoscript, so every adapter entry
  * point (tags.img, tags.a, externalBlocks.figure) is exercised as configured.
  *
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license AGPL-3.0-or-later
  */
 final class NonPublicFileRenderingTest extends FunctionalTestCase

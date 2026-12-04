@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -24,10 +24,10 @@ use TYPO3\CMS\Frontend\ContentObject\ContentObjectRenderer;
  * This adapter bridges TypoScript preUserFunc interface to the modern
  * service-based architecture (ImageResolverService → ImageRenderingService).
  *
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license AGPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de/
  */
 class ImageRenderingAdapter
 {
@@ -90,8 +90,8 @@ class ImageRenderingAdapter
      *
      * @return string Rendered HTML (img tag only, no figure wrapper)
      *
-     * @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/546
-     * @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/566
+     * @see https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/546
+     * @see https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/566
      */
     #[AsAllowedCallable]
     public function renderImageAttributes(?string $content, array $conf, ServerRequestInterface $request): string
@@ -184,8 +184,8 @@ class ImageRenderingAdapter
      *
      * @return string Pre-processed content for typolink to wrap
      *
-     * @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/718
-     * @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/667
+     * @see https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/718
+     * @see https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/667
      */
     #[AsAllowedCallable]
     public function prepareInlineLinkContent(?string $content, array $conf, ServerRequestInterface $request): string
@@ -213,7 +213,7 @@ class ImageRenderingAdapter
      *
      * @return string Rendered HTML with link wrapper
      *
-     * @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/659
+     * @see https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/659
      */
     #[AsAllowedCallable]
     public function renderInlineLink(?string $content, array $conf, ServerRequestInterface $request): string
@@ -321,7 +321,7 @@ class ImageRenderingAdapter
             // Block images inside <a> tags within <figure> elements should be
             // processed by renderFigure() instead. Only process truly inline images
             // here to avoid interfering with figure rendering.
-            // See: https://github.com/netresearch/t3x-rte_ckeditor_image/issues/580
+            // See: https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/580
             $imageClass  = $imageAttributes['class'] ?? '';
             $splitResult = preg_split('/\s+/', $imageClass, -1, PREG_SPLIT_NO_EMPTY);
             $classTokens = is_array($splitResult) ? $splitResult : [];
@@ -572,7 +572,7 @@ class ImageRenderingAdapter
      *
      * @return string Content with nested <a> wrapper stripped, or original if no match
      *
-     * @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/667
+     * @see https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/667
      */
     private function stripNestedLinkWrapper(string $html): string
     {
@@ -640,7 +640,7 @@ class ImageRenderingAdapter
         // If no images found, still resolve t3:// links and validate protocols before returning.
         // When used via externalBlocks.a (custom TypoScript), this handler must resolve
         // t3:// links explicitly and validate protocols for text-only links.
-        // See: https://github.com/netresearch/t3x-rte_ckeditor_image/issues/606
+        // See: https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/606
         if ($images === []) {
             if (isset($linkAttributes['href'])) {
                 // SECURITY: Validate protocol for text-only links (defense-in-depth).
@@ -852,7 +852,7 @@ class ImageRenderingAdapter
      *
      * @return string Rendered HTML
      *
-     * @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/555
+     * @see https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/555
      */
     #[AsAllowedCallable]
     public function renderFigure(?string $content, array $conf, ServerRequestInterface $request): string
@@ -880,7 +880,7 @@ class ImageRenderingAdapter
             // We must strip the outer <figure> tags first — otherwise parseFunc_RTE's
             // externalBlocks.figure would re-capture the same outer figure and call
             // renderFigure() again, causing infinite recursion.
-            // @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/698
+            // @see https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/698
             if (
                 $this->cObj instanceof ContentObjectRenderer
                 && preg_match('/^(<figure\b[^>]*>)([\s\S]*)(<\/figure>\s*)$/i', trim($figureHtml), $matches) === 1

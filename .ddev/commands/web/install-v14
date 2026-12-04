@@ -4,7 +4,7 @@
 ## Usage: install-v14
 ## Example: ddev install-v14
 
-# Copyright (c) 2025-2026 Netresearch DTT GmbH
+# Copyright (c) 2025-2026 Lufox Digital GmbH
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 VERSION=v14
@@ -445,7 +445,7 @@ CONCAT(
 <p>A well-designed article might include several visual elements: here is a status indicator <img class="image image-inline" src="fileadmin/user_upload/icon.jpg" alt="status" width="18" height="18" data-htmlarea-file-uid="', @file4_uid, '" data-htmlarea-file-table="sys_file">, followed by explanatory text, then another visual marker <img class="image image-inline" src="fileadmin/user_upload/icon.jpg" alt="marker" width="18" height="18" data-htmlarea-file-uid="', @file4_uid, '" data-htmlarea-file-table="sys_file">, more context about the feature being discussed, and finally a third reference image <img class="image image-inline" src="fileadmin/user_upload/icon.jpg" alt="reference" width="18" height="18" data-htmlarea-file-uid="', @file4_uid, '" data-htmlarea-file-table="sys_file"> that completes the visual narrative. Each image maintains its position relative to the text, regardless of screen size or zoom level.</p>
 
 <h5>Images with Links</h5>
-<p>Inline images can also serve as clickable elements. For example, this social media icon <a href="https://github.com/netresearch" target="_blank"><img class="image image-inline" src="fileadmin/user_upload/icon.jpg" alt="GitHub" width="24" height="24" data-htmlarea-file-uid="', @file4_uid, '" data-htmlarea-file-table="sys_file"></a> links to our GitHub profile. Similarly, you might want to link a product badge <a href="https://packagist.org/packages/netresearch/rte-ckeditor-image" target="_blank"><img class="image image-inline" src="fileadmin/user_upload/inline-small.jpg" alt="Packagist" width="50" height="38" data-htmlarea-file-uid="', @file2_uid, '" data-htmlarea-file-table="sys_file"></a> to the relevant package repository. These linked inline images are particularly useful for documentation and marketing content.</p>
+<p>Inline images can also serve as clickable elements. For example, this social media icon <a href="https://github.com/lufox-digital" target="_blank"><img class="image image-inline" src="fileadmin/user_upload/icon.jpg" alt="GitHub" width="24" height="24" data-htmlarea-file-uid="', @file4_uid, '" data-htmlarea-file-table="sys_file"></a> links to our GitHub profile. Similarly, you might want to link a product badge <a href="https://packagist.org/packages/netresearch/rte-ckeditor-image" target="_blank"><img class="image image-inline" src="fileadmin/user_upload/inline-small.jpg" alt="Packagist" width="50" height="38" data-htmlarea-file-uid="', @file2_uid, '" data-htmlarea-file-table="sys_file"></a> to the relevant package repository. These linked inline images are particularly useful for documentation and marketing content.</p>
 
 <h5>Text Continues After Image Sections</h5>
 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam auctor, nunc nec ultricies ultricies, nunc nisl aliquam nisl, eget aliquam nunc nisl sit amet nisl. Sed euismod, nunc sit amet aliquam aliquam, nunc nisl aliquam nisl, eget aliquam nunc nisl sit amet nisl. Fusce vehicula dolor arcu, sit amet blandit dolor mollis nec. Donec viverra eleifend lacus, vitae ullamcorper metus.</p>
@@ -538,7 +538,7 @@ CONCAT(
 <div class="card-body">
 
 <h5 class="border-bottom pb-2 mb-3">Without Caption &rarr; Standalone &lt;img&gt;</h5>
-<p>These aligned images have <strong>no caption</strong>. After the <a href="https://github.com/netresearch/t3x-rte_ckeditor_image/issues/595">#595</a> fix, they render as plain <code>&lt;img&gt;</code> elements with the alignment class directly on the image &mdash; no <code>&lt;figure&gt;</code> wrapper.</p>
+<p>These aligned images have <strong>no caption</strong>. After the <a href="https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/595">#595</a> fix, they render as plain <code>&lt;img&gt;</code> elements with the alignment class directly on the image &mdash; no <code>&lt;figure&gt;</code> wrapper.</p>
 
 <div class="row mb-4">
 <div class="col-lg-4 mb-3">
@@ -609,7 +609,7 @@ CONCAT(
 </div>
 
 <div class="alert alert-info">
-<strong>What changed in <a href="https://github.com/netresearch/t3x-rte_ckeditor_image/issues/595">#595</a>:</strong>
+<strong>What changed in <a href="https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/595">#595</a>:</strong>
 <ul class="mb-0">
 <li><strong>Before fix:</strong> An alignment class (e.g. <code>image-left</code>) triggered a <code>&lt;figure&gt;</code> wrapper even without a caption, producing empty <code>&lt;figure&gt;</code> elements.</li>
 <li><strong>After fix:</strong> Only the presence of a <code>&lt;figcaption&gt;</code> triggers the <code>&lt;figure&gt;</code> wrapper. Without a caption, the alignment class is applied directly to the <code>&lt;img&gt;</code> element.</li>
@@ -646,7 +646,7 @@ CONCAT(
 <p>Images can be wrapped in links to external URLs, internal pages, or files. The link is set via the image edit dialog in CKEditor.</p>
 <hr>
 <h5>Inline Image Link</h5>
-<p>Here is a linked inline image: <a href="https://github.com/netresearch/t3x-rte_ckeditor_image" target="_blank" class="text-decoration-none"><img class="image image-inline" src="fileadmin/user_upload/icon.jpg" alt="GitHub" width="24" height="24" data-htmlarea-file-uid="', @file4_uid, '" data-htmlarea-file-table="sys_file"></a> linking to our GitHub repository.</p>
+<p>Here is a linked inline image: <a href="https://github.com/lufox-digital/t3x-rte_ckeditor_image" target="_blank" class="text-decoration-none"><img class="image image-inline" src="fileadmin/user_upload/icon.jpg" alt="GitHub" width="24" height="24" data-htmlarea-file-uid="', @file4_uid, '" data-htmlarea-file-table="sys_file"></a> linking to our GitHub repository.</p>
 </div>
 </div>
 </div>
@@ -804,7 +804,7 @@ CONCAT(
 
 <h5 class="border-bottom pb-2 mb-3">Multiple Linked Inline Images in Text</h5>
 <p>This paragraph contains several linked inline images that serve as navigation aids:
-Visit our <a href="https://github.com/netresearch/t3x-rte_ckeditor_image" target="_blank"><img class="image image-inline" src="fileadmin/user_upload/icon.jpg" alt="GitHub" width="24" height="24" data-htmlarea-file-uid="', @file4_uid, '" data-htmlarea-file-table="sys_file"></a> GitHub repository,
+Visit our <a href="https://github.com/lufox-digital/t3x-rte_ckeditor_image" target="_blank"><img class="image image-inline" src="fileadmin/user_upload/icon.jpg" alt="GitHub" width="24" height="24" data-htmlarea-file-uid="', @file4_uid, '" data-htmlarea-file-table="sys_file"></a> GitHub repository,
 check the <a href="https://packagist.org/packages/netresearch/rte-ckeditor-image" target="_blank"><img class="image image-inline" src="fileadmin/user_upload/inline-small.jpg" alt="Packagist" width="40" height="30" data-htmlarea-file-uid="', @file2_uid, '" data-htmlarea-file-table="sys_file"></a> Packagist page,
 or read the <a href="https://docs.typo3.org" target="_blank"><img class="image image-inline" src="fileadmin/user_upload/icon.jpg" alt="Docs" width="24" height="24" data-htmlarea-file-uid="', @file4_uid, '" data-htmlarea-file-table="sys_file"></a> documentation.</p>
 
@@ -813,7 +813,7 @@ or read the <a href="https://docs.typo3.org" target="_blank"><img class="image i
 <h5 class="border-bottom pb-2 mb-3">Linked Block Image with Caption and Alignment</h5>
 <div class="clearfix">
 <figure class="image image-left mb-3">
-<a href="https://netresearch.de" target="_blank">
+<a href="https://www.lufox.de/" target="_blank">
 <img src="fileadmin/user_upload/medium.jpg" alt="Netresearch" width="180" height="135" data-htmlarea-file-uid="', @file3_uid, '" data-htmlarea-file-table="sys_file" class="rounded">
 </a>
 <figcaption class="small">Left-aligned, linked, with caption</figcaption>
@@ -858,7 +858,7 @@ CONCAT(
 <div class="col-md-4 mb-3">
 <div class="border rounded p-3 h-100">
 <h6 class="text-muted">Image + Text</h6>
-<p class="mb-2"><a href="https://github.com/netresearch" target="_blank"><img class="image image-inline" src="fileadmin/user_upload/icon.jpg" alt="GitHub" width="20" height="20" data-htmlarea-file-uid="', @file4_uid, '" data-htmlarea-file-table="sys_file"> Netresearch GitHub</a></p>
+<p class="mb-2"><a href="https://github.com/lufox-digital" target="_blank"><img class="image image-inline" src="fileadmin/user_upload/icon.jpg" alt="GitHub" width="20" height="20" data-htmlarea-file-uid="', @file4_uid, '" data-htmlarea-file-table="sys_file"> Lufox GitHub</a></p>
 <code class="small">&lt;a&gt;[img] text&lt;/a&gt;</code>
 </div>
 </div>

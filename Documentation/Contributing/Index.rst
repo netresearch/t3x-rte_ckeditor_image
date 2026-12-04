@@ -1,6 +1,6 @@
 .. include:: /Includes.rst.txt
 
-.. Copyright (c) 2025-2026 Netresearch DTT GmbH
+.. Copyright (c) 2025-2026 Lufox Digital GmbH
    SPDX-License-Identifier: AGPL-3.0-or-later
 
 .. _contributing:
@@ -14,8 +14,8 @@ Support & Contributing
 Get Help
 ========
 
-- `GitHub Issues <https://github.com/netresearch/t3x-rte_ckeditor_image/issues>`__
-- `GitHub Discussions <https://github.com/netresearch/t3x-rte_ckeditor_image/discussions>`__
+- `GitHub Issues <https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues>`__
+- `GitHub Discussions <https://github.com/lufox-digital/t3x-rte_ckeditor_image/discussions>`__
 - `TYPO3 Slack #ext-rte_ckeditor_image <https://typo3.slack.com/archives/ext-rte_ckeditor_image>`__
 
 
@@ -24,7 +24,7 @@ Get Help
 Contribute Code
 ===============
 
-- Report bugs or request features via `GitHub Issues <https://github.com/netresearch/t3x-rte_ckeditor_image/issues>`__
+- Report bugs or request features via `GitHub Issues <https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues>`__
 - Submit pull requests for code improvements
 - Improve documentation via pull requests
 - Follow `TYPO3 Contribution Guidelines <https://docs.typo3.org/m/typo3/guide-contributionworkflow/main/en-us/>`__
@@ -78,7 +78,7 @@ Credits
 Development & Maintenance
 -------------------------
 
-- `Netresearch DTT GmbH <https://www.netresearch.de/>`__
+- `Lufox Digital GmbH <https://www.lufox.de/>`__
 - Sebastian Koschel
 - Sebastian Mendel
 - Rico Sonntag
@@ -86,7 +86,7 @@ Development & Maintenance
 Community Contributors
 ----------------------
 
-See `GitHub Contributors <https://github.com/netresearch/t3x-rte_ckeditor_image/graphs/contributors>`__
+See `GitHub Contributors <https://github.com/lufox-digital/t3x-rte_ckeditor_image/graphs/contributors>`__
 
 
 .. _contributing-resources:

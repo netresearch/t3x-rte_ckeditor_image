@@ -1,5 +1,5 @@
 <!--
-Copyright (c) 2025-2026 Netresearch DTT GmbH
+Copyright (c) 2025-2026 Lufox Digital GmbH
 SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 
@@ -123,7 +123,7 @@ Tests/
 
 ## CI Environment
 
-- CI runs via the centralized `netresearch/typo3-ci-workflows` reusable workflows; the per-repo matrix lives in `.github/workflows/ci.yml`
+- CI runs via the centralized `lufox-digital/typo3-ci-workflows` reusable workflows; the per-repo matrix lives in `.github/workflows/ci.yml`
 - CI matrix: PHP 8.2/8.3/8.4/8.5/8.6 x TYPO3 ^13.4.21/^14.3
 - CGL runs once, on the first PHP version of the matrix (currently 8.2); coverage upload is handled by the central workflow
 - JavaScript tests run once (not PHP/TYPO3 version dependent)

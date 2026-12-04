@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -23,7 +23,7 @@ if (preg_match('/^(fix|feature|feat)\//', $gitBranch)) {
     }
 }
 
-$githubUrl = 'https://github.com/netresearch/t3x-rte_ckeditor_image';
+$githubUrl = 'https://github.com/lufox-digital/t3x-rte_ckeditor_image';
 $branchUrl = $githubUrl . '/tree/' . urlencode($gitBranch);
 $prUrl = $prNumber ? $githubUrl . '/pull/' . $prNumber : null;
 ?>
@@ -77,7 +77,7 @@ $prUrl = $prNumber ? $githubUrl . '/pull/' . $prNumber : null;
         <div class="title-row">
             <div class="logo">
                 <svg viewBox="-75 -75 440 440" version="1.2">
-                    <title>Netresearch DTT GmbH</title>
+                    <title>Lufox Digital GmbH</title>
                     <g>
                         <path fill="#2999a4" d="M209.6,0V31.62h32.77a26.38,26.38,0,0,1,26.44,26.43V242a26.38,26.38,0,0,1-26.44,26.44H209.6V300h47.93a42.77,42.77,0,0,0,42.86-42.86V42.89A42.76,42.76,0,0,0,257.53,0ZM43.25,0A42.76,42.76,0,0,0,.39,42.89V257.18A42.76,42.76,0,0,0,43.25,300H91.18V268.46H58.4A26.38,26.38,0,0,1,32,242v-184A26.37,26.37,0,0,1,58.4,31.62H91.18V0Z" transform="translate(-0.39 -0.04)"/>
                         <path fill="#595a62" d="M221.44,120.41c0-34.48-13.94-57.82-48.93-57.82-26.62,0-48.54,7.74-64.17,26.56l-.7-22.06-28.31.06V232.94h31.59V124.69c7.14-18.38,32.14-34.8,53-34.5,27.38.4,25.2,26.24,26,45.81v96.94h31.58" transform="translate(-0.39 -0.04)"/>
@@ -157,7 +157,7 @@ $prUrl = $prNumber ? $githubUrl . '/pull/' . $prNumber : null;
                 <div class="card">
                     <h3>💻 GitHub</h3>
                     <p>Source code, issues, and contributions</p>
-                    <a href="https://github.com/netresearch/t3x-rte_ckeditor_image" target="_blank">Open GitHub →</a>
+                    <a href="https://github.com/lufox-digital/t3x-rte_ckeditor_image" target="_blank">Open GitHub →</a>
                 </div>
             </div>
         </div>
@@ -172,7 +172,7 @@ $prUrl = $prNumber ? $githubUrl . '/pull/' . $prNumber : null;
     </div>
 
     <div class="footer">
-        <p>Developed by <a href="https://www.netresearch.de/" target="_blank">Netresearch DTT GmbH</a></p>
+        <p>Developed by <a href="https://www.lufox.de/" target="_blank">Lufox Digital GmbH</a></p>
         <p style="margin-top:10px;opacity:.8">License: AGPL-3.0-or-later</p>
     </div>
 </div>

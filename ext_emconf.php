@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -17,8 +17,8 @@ $EM_CONF[$_EXTKEY] = [
     'description'    => 'Adds FAL image support to CKEditor in the rich text editor.',
     'category'       => 'be',
     'author'         => 'Sebastian Koschel, Sebastian Mendel, Rico Sonntag',
-    'author_email'   => 'sebastian.koschel@netresearch.de, sebastian.mendel@netresearch.de, rico.sonntag@netresearch.de',
-    'author_company' => 'Netresearch DTT GmbH',
+    'author_email'   => 'sebastian.koschel@lufox.de, sebastian.mendel@lufox.de, rico.sonntag@lufox.de',
+    'author_company' => 'Lufox Digital GmbH',
     'state'          => 'stable',
     'version'        => '13.11.0',
     'constraints'    => [

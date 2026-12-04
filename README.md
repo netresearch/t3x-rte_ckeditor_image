@@ -1,19 +1,19 @@
 <!--
-Copyright (c) 2025-2026 Netresearch DTT GmbH
+Copyright (c) 2025-2026 Lufox Digital GmbH
 SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 
-[![Latest GitHub release](https://img.shields.io/github/v/release/netresearch/t3x-rte_ckeditor_image?sort=semver&logo=github)](https://github.com/netresearch/t3x-rte_ckeditor_image/releases/latest)
-[![License](https://img.shields.io/github/license/netresearch/t3x-rte_ckeditor_image)](https://github.com/netresearch/t3x-rte_ckeditor_image/blob/main/LICENSE)
-[![CI](https://github.com/netresearch/t3x-rte_ckeditor_image/actions/workflows/ci.yml/badge.svg)](https://github.com/netresearch/t3x-rte_ckeditor_image/actions/workflows/ci.yml)
-[![Security checks](https://github.com/netresearch/t3x-rte_ckeditor_image/actions/workflows/checks.yml/badge.svg)](https://github.com/netresearch/t3x-rte_ckeditor_image/actions/workflows/checks.yml)
+[![Latest GitHub release](https://img.shields.io/github/v/release/lufox-digital/t3x-rte_ckeditor_image?sort=semver&logo=github)](https://github.com/lufox-digital/t3x-rte_ckeditor_image/releases/latest)
+[![License](https://img.shields.io/github/license/lufox-digital/t3x-rte_ckeditor_image)](https://github.com/lufox-digital/t3x-rte_ckeditor_image/blob/main/LICENSE)
+[![CI](https://github.com/lufox-digital/t3x-rte_ckeditor_image/actions/workflows/ci.yml/badge.svg)](https://github.com/lufox-digital/t3x-rte_ckeditor_image/actions/workflows/ci.yml)
+[![Security checks](https://github.com/lufox-digital/t3x-rte_ckeditor_image/actions/workflows/checks.yml/badge.svg)](https://github.com/lufox-digital/t3x-rte_ckeditor_image/actions/workflows/checks.yml)
 [![OpenSSF Scorecard](https://img.shields.io/ossf-scorecard/github.com/netresearch/t3x-rte_ckeditor_image?label=openssf+scorecard&style=flat)](https://securityscorecards.dev/viewer/?uri=github.com/netresearch/t3x-rte_ckeditor_image)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/11718/badge)](https://www.bestpractices.dev/projects/11718)
 [![OpenSSF Baseline](https://www.bestpractices.dev/projects/11718/baseline)](https://www.bestpractices.dev/en/projects/11718#openssf_security_baseline)
 [![PHPStan](https://img.shields.io/badge/PHPStan-level%2010-brightgreen.svg?logo=php)](https://phpstan.org/)
 [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-3.0-4baaaa.svg)](CODE_OF_CONDUCT.md)
 [![codecov](https://codecov.io/gh/netresearch/t3x-rte_ckeditor_image/graph/badge.svg)](https://codecov.io/gh/netresearch/t3x-rte_ckeditor_image)
-[![SLSA 3](https://slsa.dev/images/gh-badge-level3.svg)](https://github.com/netresearch/t3x-rte_ckeditor_image/attestations)
+[![SLSA 3](https://slsa.dev/images/gh-badge-level3.svg)](https://github.com/lufox-digital/t3x-rte_ckeditor_image/attestations)
 [![Documentation](https://img.shields.io/badge/docs-docs.typo3.org-orange.svg?logo=typo3)](https://docs.typo3.org/p/netresearch/rte-ckeditor-image/main/en-us/)
 
 [![Composer](https://typo3-badges.dev/badge/rte_ckeditor_image/composer/shields.svg)](https://packagist.org/packages/netresearch/rte-ckeditor-image)
@@ -111,10 +111,10 @@ The `main` branch targets the current TYPO3 LTS releases. Earlier TYPO3 versions
 
 | TYPO3 | Extension branch | Latest release | PHP | Status |
 |-------|------------------|----------------|-----|--------|
-| **13.4 LTS / 14.3 LTS** | [`main`](https://github.com/netresearch/t3x-rte_ckeditor_image/tree/main) | 13.11.0 | 8.2 – 8.6 | **Actively maintained** (CKEditor 5) |
-| **12.4 LTS** | [`TYPO3_12`](https://github.com/netresearch/t3x-rte_ckeditor_image/tree/TYPO3_12) | 12.0.14 | 8.1+ | End of life since 2026-04-30 — available, no further updates |
-| **11.5 LTS** | [`TYPO3_11`](https://github.com/netresearch/t3x-rte_ckeditor_image/tree/TYPO3_11) | 11.0.17 | 7.4+ | End of life — available, no further updates |
-| **10.4 LTS** | [`TYPO3_10`](https://github.com/netresearch/t3x-rte_ckeditor_image/tree/TYPO3_10) | 10.2.5 | — | End of life — available, no further updates |
+| **13.4 LTS / 14.3 LTS** | [`main`](https://github.com/lufox-digital/t3x-rte_ckeditor_image/tree/main) | 13.11.0 | 8.2 – 8.6 | **Actively maintained** (CKEditor 5) |
+| **12.4 LTS** | [`TYPO3_12`](https://github.com/lufox-digital/t3x-rte_ckeditor_image/tree/TYPO3_12) | 12.0.14 | 8.1+ | End of life since 2026-04-30 — available, no further updates |
+| **11.5 LTS** | [`TYPO3_11`](https://github.com/lufox-digital/t3x-rte_ckeditor_image/tree/TYPO3_11) | 11.0.17 | 7.4+ | End of life — available, no further updates |
+| **10.4 LTS** | [`TYPO3_10`](https://github.com/lufox-digital/t3x-rte_ckeditor_image/tree/TYPO3_10) | 10.2.5 | — | End of life — available, no further updates |
 
 > The `TYPO3_12` and `main` branches use **CKEditor 5** (matching TYPO3 core's CKEditor 5 integration from v12 onward); the `TYPO3_11` and `TYPO3_10` branches use the legacy **CKEditor 4**. The features described below target `main` (TYPO3 v13/v14).
 
@@ -327,7 +327,7 @@ Source: [`Documentation/`](Documentation/) (reStructuredText, automatically buil
 - **[AGENTS.md](AGENTS.md)** — development guide, build commands, code standards, and PR checklist (audience: humans and AI agents).
 - **[CONTRIBUTING.md](CONTRIBUTING.md)** — contribution workflow, commit conventions, review process.
 - **[SECURITY.md](SECURITY.md)** — security policy and coordinated disclosure.
-- **[Documentation/AGENTS.md](https://github.com/netresearch/t3x-rte_ckeditor_image/blob/main/Documentation/AGENTS.md)** — TYPO3 documentation system guide.
+- **[Documentation/AGENTS.md](https://github.com/lufox-digital/t3x-rte_ckeditor_image/blob/main/Documentation/AGENTS.md)** — TYPO3 documentation system guide.
 - **`claudedocs/`** *(gitignored)* — AI development context generated per session.
 
 ---
@@ -357,7 +357,7 @@ To report a vulnerability, please follow [SECURITY.md](SECURITY.md). **Do not op
 The repository ships a complete DDEV setup with TYPO3 v13 and v14 side-by-side, Bootstrap Package preinstalled, and rendered documentation served locally:
 
 ```bash
-git clone https://github.com/netresearch/t3x-rte_ckeditor_image.git
+git clone https://github.com/lufox-digital/t3x-rte_ckeditor_image.git
 cd t3x-rte_ckeditor_image
 make up                      # Start DDEV + complete setup (one command)
 ```
@@ -431,13 +431,13 @@ gh attestation verify <downloaded-file> \
 
 Releases published before the organisation rename (2026-12-04) carry the old signer identity `https://github.com/netresearch/…`, so this command rejects them. Do not widen the pattern to the old name: `netresearch` is now another organisation. Verify such a release with `gh attestation verify <file> --owner netresearch --format json` and check that `.[].verificationResult.signature.certificate.sourceRepositoryOwnerIdentifier` is `151247`, the immutable ID of our organisation (path derived from the sigstore-go source, not yet tried on a real release).
 
-See [SLSA](https://slsa.dev) for the framework overview and [the attestations index](https://github.com/netresearch/t3x-rte_ckeditor_image/attestations) for this project's published provenance.
+See [SLSA](https://slsa.dev) for the framework overview and [the attestations index](https://github.com/lufox-digital/t3x-rte_ckeditor_image/attestations) for this project's published provenance.
 
 ### Distribution channels
 
 - **Composer** — [packagist.org/packages/netresearch/rte-ckeditor-image](https://packagist.org/packages/netresearch/rte-ckeditor-image) (recommended)
 - **TYPO3 Extension Repository (TER)** — [extensions.typo3.org/extension/rte_ckeditor_image](https://extensions.typo3.org/extension/rte_ckeditor_image) (auto-published via GitHub Actions on tag)
-- **GitHub Releases** — [releases](https://github.com/netresearch/t3x-rte_ckeditor_image/releases) (source archives + provenance attestations)
+- **GitHub Releases** — [releases](https://github.com/lufox-digital/t3x-rte_ckeditor_image/releases) (source archives + provenance attestations)
 
 ---
 
@@ -460,6 +460,6 @@ This project follows the [Contributor Covenant 3.0](CODE_OF_CONDUCT.md). For sec
 
 Licensed under the [**GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)**](LICENSE).
 
-Developed and maintained by [**Netresearch DTT GmbH**](https://www.netresearch.de/).
+Developed and maintained by [**Lufox Digital GmbH**](https://www.lufox.de/).
 
-Repository home: [github.com/netresearch/t3x-rte_ckeditor_image](https://github.com/netresearch/t3x-rte_ckeditor_image).
+Repository home: [github.com/lufox-digital/t3x-rte_ckeditor_image](https://github.com/lufox-digital/t3x-rte_ckeditor_image).

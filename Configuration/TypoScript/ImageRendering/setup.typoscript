@@ -1,4 +1,4 @@
-# Copyright (c) 2025-2026 Netresearch DTT GmbH
+# Copyright (c) 2025-2026 Lufox Digital GmbH
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 ## TS setup for TYPO3 image rendering
@@ -101,7 +101,7 @@ lib.parseFunc_RTE {
     # - target attribute processing (extTarget for external links)
     # - rel="noreferrer" for target="_blank" links
     # - ATagParams passthrough for all original attributes
-    # See: https://github.com/netresearch/t3x-rte_ckeditor_image/issues/718
+    # See: https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/718
     #
     # Our preUserFunc only strips nested link wrappers from historical
     # double-wrapped data (<a><a><img></a></a>) before the default typolink
@@ -164,13 +164,13 @@ lib.parseFunc_RTE {
 # Prevent parseFunc_RTE from wrapping whitespace in <p> tags
 # around block-level image elements. This fixes <p>&nbsp;</p>
 # artifacts between <img> and <figcaption> elements.
-# See: https://github.com/netresearch/t3x-rte_ckeditor_image/pull/482
+# See: https://github.com/lufox-digital/t3x-rte_ckeditor_image/pull/482
 #
 # Note: 'a' was removed from this list in TYPO3 v13 as a defensive
 # measure. The primary fix for duplicate link generation (<a><a><img></a></a>)
 # is in the CKEditor JavaScript upcast converter which now properly consumes
 # the parent <a> element when processing linked images.
-# See: https://github.com/netresearch/t3x-rte_ckeditor_image/issues/565
+# See: https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/565
 #******************************************************
 # Adding 'a' prevents link content from being split into separate <p> tags
 # when the link contains inline images (encapsLines would otherwise split

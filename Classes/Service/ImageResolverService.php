@@ -1,7 +1,7 @@
 <?php
 
 /*
- * Copyright (c) 2025-2026 Netresearch DTT GmbH
+ * Copyright (c) 2025-2026 Lufox Digital GmbH
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
@@ -31,10 +31,10 @@ use TYPO3\CMS\Core\TypoScript\FrontendTypoScript;
  * RESPONSIBILITY: Transform raw attributes into validated, type-safe DTOs.
  * ALL security checks MUST happen here before DTO construction.
  *
- * @author  Netresearch DTT GmbH
+ * @author  Lufox Digital GmbH
  * @license AGPL-3.0-or-later
  *
- * @see    https://www.netresearch.de
+ * @see    https://www.lufox.de/
  */
 class ImageResolverService
 {
@@ -765,7 +765,7 @@ class ImageResolverService
      * - data-{attr}-override="Custom Value" means "use 'Custom Value' as the attribute value"
      * - No override: fall back to attribute value or file property
      *
-     * @see https://github.com/netresearch/t3x-rte_ckeditor_image/issues/502
+     * @see https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/502
      *
      * @param string               $attribute  Attribute name
      * @param array<string,string> $attributes Attributes array

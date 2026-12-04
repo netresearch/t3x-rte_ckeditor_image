@@ -1,6 +1,6 @@
 .. include:: /Includes.rst.txt
 
-.. Copyright (c) 2025-2026 Netresearch DTT GmbH
+.. Copyright (c) 2025-2026 Lufox Digital GmbH
    SPDX-License-Identifier: AGPL-3.0-or-later
 
 .. _troubleshooting-index:
@@ -95,7 +95,7 @@ Self-Help Resources
 1. Check this troubleshooting guide
 2. Review :ref:`integration-configuration`
 3. Consult :ref:`examples-common-use-cases`
-4. Search `GitHub Issues <https://github.com/netresearch/t3x-rte_ckeditor_image/issues>`__
+4. Search `GitHub Issues <https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues>`__
 
 Community Support
 -----------------
@@ -104,7 +104,7 @@ Community Support
    Multiple community channels are available for support:
 
 **GitHub Discussions**
-   `github.com/netresearch/t3x-rte_ckeditor_image/discussions <https://github.com/netresearch/t3x-rte_ckeditor_image/discussions>`__
+   `github.com/lufox-digital/t3x-rte_ckeditor_image/discussions <https://github.com/lufox-digital/t3x-rte_ckeditor_image/discussions>`__
 
 **TYPO3 Slack**
    `#ext-rte_ckeditor_image channel <https://typo3.slack.com/archives/ext-rte_ckeditor_image>`__
@@ -123,7 +123,7 @@ Reporting Bugs
    3. Test with minimal configuration
    4. Collect debugging information
 
-**Report bugs:** `github.com/netresearch/t3x-rte_ckeditor_image/issues <https://github.com/netresearch/t3x-rte_ckeditor_image/issues>`__
+**Report bugs:** `github.com/lufox-digital/t3x-rte_ckeditor_image/issues <https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues>`__
 
 Include:
 

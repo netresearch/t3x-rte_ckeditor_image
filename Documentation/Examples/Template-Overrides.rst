@@ -1,6 +1,6 @@
 .. include:: /Includes.rst.txt
 
-.. Copyright (c) 2025-2026 Netresearch DTT GmbH
+.. Copyright (c) 2025-2026 Lufox Digital GmbH
    SPDX-License-Identifier: AGPL-3.0-or-later
 
 .. _examples-template-overrides:
@@ -47,7 +47,7 @@ The extension provides six Fluid templates for different rendering contexts:
 
     Partials ship in the standard TYPO3 location
     ``Resources/Private/Partials/Image/`` (see
-    `#547 <https://github.com/netresearch/t3x-rte_ckeditor_image/issues/547>`__).
+    `#547 <https://github.com/lufox-digital/t3x-rte_ckeditor_image/issues/547>`__).
     Templates live in ``Resources/Private/Templates/Image/`` and layouts in
     ``Resources/Private/Templates/Layouts/``. When overriding, point your
     ``partialRootPaths`` at your site package's ``Resources/Private/Partials/``.
