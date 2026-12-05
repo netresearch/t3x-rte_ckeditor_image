@@ -1,0 +1,2 @@
+- The copyright lines in the file headers of test fixtures name Lufox Digital GmbH.
+- The OpenSSF Scorecard badge and viewer link point to `lufox-digital`, where the current Scorecard results are published.
