@@ -7,7 +7,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 [![License](https://img.shields.io/github/license/lufox-digital/t3x-rte_ckeditor_image)](https://github.com/lufox-digital/t3x-rte_ckeditor_image/blob/main/LICENSE)
 [![CI](https://github.com/lufox-digital/t3x-rte_ckeditor_image/actions/workflows/ci.yml/badge.svg)](https://github.com/lufox-digital/t3x-rte_ckeditor_image/actions/workflows/ci.yml)
 [![Security checks](https://github.com/lufox-digital/t3x-rte_ckeditor_image/actions/workflows/checks.yml/badge.svg)](https://github.com/lufox-digital/t3x-rte_ckeditor_image/actions/workflows/checks.yml)
-[![OpenSSF Scorecard](https://img.shields.io/ossf-scorecard/github.com/netresearch/t3x-rte_ckeditor_image?label=openssf+scorecard&style=flat)](https://securityscorecards.dev/viewer/?uri=github.com/netresearch/t3x-rte_ckeditor_image)
+[![OpenSSF Scorecard](https://img.shields.io/ossf-scorecard/github.com/lufox-digital/t3x-rte_ckeditor_image?label=openssf+scorecard&style=flat)](https://securityscorecards.dev/viewer/?uri=github.com/lufox-digital/t3x-rte_ckeditor_image)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/11718/badge)](https://www.bestpractices.dev/projects/11718)
 [![OpenSSF Baseline](https://www.bestpractices.dev/projects/11718/baseline)](https://www.bestpractices.dev/en/projects/11718#openssf_security_baseline)
 [![PHPStan](https://img.shields.io/badge/PHPStan-level%2010-brightgreen.svg?logo=php)](https://phpstan.org/)

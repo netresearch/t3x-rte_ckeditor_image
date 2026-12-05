@@ -1,0 +1,2 @@
+- File header comments in tests and fixtures name Lufox Digital GmbH, as the other files of this repository already do.
+- The OpenSSF Scorecard badge and viewer link point to `lufox-digital`, where the current Scorecard results are published.
